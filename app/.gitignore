@@ -1,0 +1,68 @@
+# ============================
+#  Android / Gradle
+# ============================
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+/app/build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+/release/
+local.properties
+
+# Keystores y credenciales (NUNCA subir)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+
+# Archivos de sistema
+Thumbs.db
+desktop.ini
+
+# ============================
+#  Herramientas de IA
+# ============================
+# Claude / Claude Code
+.claude/
+CLAUDE.md
+.claude.json
+.mcp.json
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+
+# GitHub Copilot / VS Code
+.github/copilot-instructions.md
+.vscode/
+
+# Windsurf
+.windsurf/
+.windsurfrules
+
+# Aider
+.aider*
+.aider.chat.history.md
+.aider.input.history
+
+# Continue / Cody / otros
+.continue/
+.sourcegraph/
+
+# Contexto y prompts locales
+.ai/
+ai-context/
+*.prompt
